@@ -1,14 +1,49 @@
-# Compiler files
+# Foundry files
 cache/
 out/
+broadcast/*/31337/
+broadcast/**/dry-run/
 
-# Ignores development broadcast logs
-!/broadcast
-/broadcast/*/31337/
-/broadcast/**/dry-run/
+# Keep broadcast folder structure but ignore local chain data
+!broadcast/.gitkeep
 
-# Docs
-docs/
+# Coverage reports
+coverage/
+coverage.json
+*.lcov
 
-# Dotenv file
+# Gas reports
+gas-report.txt
+
+# Environment variables
 .env
+.env.local
+.env.*.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+
+# Documentation build artifacts
+docs/_build/
+site/
+
+# Script output files (keep structure but ignore generated content)
+script/target/*.json
+!script/target/.gitkeep
+
+# zkSync (if used)
+zkout/
